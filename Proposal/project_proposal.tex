@@ -1,0 +1,73 @@
+\documentclass[12pt]{extarticle}
+\usepackage[utf8]{inputenc}
+\usepackage{cite}
+\usepackage{url}
+
+\title{Exploring Eczema Associated Protein Interactions Through Graph Theory}
+\author{Daphne Shaw, Jeff Ginn}
+\date{Fall 2026 - 625.736}
+
+\begin{document}
+
+\maketitle
+
+We would like to explore the application of graph theory in protein to protein interactions associated with eczema. This project idea was inspired by the PXD040164 \cite{PXD040164} database, based on the work of Rusbjerg-Weberskov et al. \cite{Rusbjerg2023}, which identifies 143 potential interaction partners of a protein associated with eczema. We would then like to use the STRING database \cite{STRING2025} to identify additional interactions among these proteins. We will construct a bipartite graph separating eczema associated proteins from other proteins, and apply algorithms such as maximum bipartite matching, minimum vertex cover, and maximum-weight matching, using STRING confidence scores as the edge weights, to analyze the relationships. The goal is to identify important protein connections through these methods.
+
+
+\section*{Process}
+
+1. Analyze/summarize the PXD040164 dataset. Extract the nine known proteins associated with eczema/psoriasis.
+
+
+2. Using STRING, identify additional interactions among the 143 proteins and obtain confidence scores for each interaction.
+
+
+3. Construct a bipartite graph separating the nine eczema associated proteins from the other proteins, the edges 
+being the STRING interactions between the two groups.
+
+
+4. Use methods such as maximum bipartite matching to find protein interaction pairs and minimum vertex cover to find the smallest set of proteins that cover all edges.
+
+
+5. Examine vertex degrees to identify proteins connected to multiple eczema associated proteins.
+
+
+\bibliographystyle{plain}
+\begin{thebibliography}{9}
+\bibitem{PXD040164}
+Rusbjerg-Weberskov, C. E., Johansen, M. L.,
+Nowak, J. S., Otzen, D. E., Pedersen, J. S.,
+Enghild, J. J., \& Nielsen, N. S. (2023).
+\textit{The C-terminal domain of periostin is
+intrinsically disordered and interacts with
+143 proteins in an in vitro epidermal model
+of atopic dermatitis}
+[Mass spectrometry dataset].
+ProteomeXchange Consortium via PRIDE.
+\url{https://doi.org/10.6019/PXD040164}
+
+\bibitem{Rusbjerg2023}
+Rusbjerg-Weberskov, C. E., Johansen, M. L.,
+Nowak, J. S., Otzen, D. E., Pedersen, J. S.,
+Enghild, J. J., \& Nielsen, N. S. (2023).
+Periostin C-terminal is intrinsically disordered
+and interacts with 143 proteins in an in vitro
+epidermal model of atopic dermatitis.
+\textit{Biochemistry}, 62(19), 2803--2815.
+\url{https://doi.org/10.1021/acs.biochem.3c00176}
+
+\bibitem{STRING2025}
+Szklarczyk, D., Nastou, K., Koutrouli, M.,
+Kirsch, R., Mehryary, F., Hachilif, R.,
+Hu, D., Peluso, M. E., Huang, Q., Fang, T.,
+Doncheva, N. T., Pyysalo, S., Bork, P.,
+Jensen, L. J., \& von Mering, C. (2025).
+The STRING database in 2025: Protein networks
+with directionality of regulation.
+\textit{Nucleic Acids Research}, 53(D1),
+D730--D737.
+\url{https://doi.org/10.1093/nar/gkae1113}
+
+\end{thebibliography}
+
+\end{document}
