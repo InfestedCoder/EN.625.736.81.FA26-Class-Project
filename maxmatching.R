@@ -2,6 +2,7 @@ library(igraph)
 
 g <- readRDS("Outputs/bipartite_graph.rds")
 
+# Source: https://r.igraph.org/reference/matching.html
 m <- max_bipartite_match(
   g,
   types = V(g)$type,
