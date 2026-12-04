@@ -3,6 +3,7 @@ title: "736_proj_code"
 author: "Daphne Shaw"
 date: "2026-11-21"
 output: pdf_document
+knit: (function(input_file, encoding) { rmarkdown::render(input_file, encoding = encoding, output_dir = "Outputs") })
 ---
 
 ```{r}
@@ -11,7 +12,7 @@ library(dplyr)
 library(writexl)
 
 project_dir <- "."
-output_dir <- file.path(project_dir, "Output")
+output_dir <- file.path(project_dir, "Outputs")
 dir.create(output_dir, showWarnings = FALSE)
 input_file <- file.path(project_dir, "Resources", "Supplementary spreadsheet 1.xlsx")
 stopifnot(file.exists(input_file))
@@ -232,7 +233,7 @@ print(unmapped)
 ```
 
 ```{r}
-# 146 interactions connecting to two groups
+# 64 interactions connecting to two groups
 # Match each gene to disease classification
 groups <- setNames(
   proteins$disease_group,

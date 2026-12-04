@@ -1,7 +1,7 @@
 # Source: https://r.igraph.org/
 library(igraph)
 
-output_dir <- "Output"
+output_dir <- "Outputs"
 
 proteins <- read.csv(file.path(output_dir, "eczema_143_proteins_R.csv"))
 edges <- read.csv(file.path(output_dir, "STRING_bipartite_edges_400.csv"))

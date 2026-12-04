@@ -16,9 +16,9 @@ BiocManager::install("STRINGdb")
 Working directory must be this folder. 
 
 ```r
-rmarkdown::render("spreadsheetanalysis.Rmd", output_dir = "Output")
+rmarkdown::render("spreadsheetanalysis.Rmd", output_dir = "Outputs")
 ```
 
 In RStudio, Knit does the same thing. Pandoc and LaTeX are required for the PDF.
 
-Outputs are written to `Output/` (gitignored), including `spreadsheetanalysis.pdf`, `eczema_143_proteins_R.csv`, `eczema_143_proteins_STRING_R.txt`, `eczema_protein_analysis_R.xlsx`, `STRING_protein_mapping.csv`, `STRING_interactions_400.csv`, and `STRING_bipartite_edges_400.csv`.
+The notebook writes to `Outputs/`, including `spreadsheetanalysis.pdf`, `eczema_143_proteins_R.csv`, `eczema_143_proteins_STRING_R.txt`, `eczema_protein_analysis_R.xlsx`, `STRING_protein_mapping.csv`, `STRING_interactions_400.csv`, and `STRING_bipartite_edges_400.csv`.
